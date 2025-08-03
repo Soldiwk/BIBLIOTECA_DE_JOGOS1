@@ -1,0 +1,88 @@
+/* Estilo geral do site */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Degradê principal do site */
+.cor_do_site {
+    background: linear-gradient(135deg, #ff3c3c 0%, #ff8a00 50%, #ffcc00 100%);
+    min-height: 100vh;
+    padding: 20px;
+    box-shadow: inset 0 0 50px rgba(0,0,0,0.1);
+}
+
+/* Estilo para a caixa de créditos */
+.borda_créditos {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 15px;
+    margin: 20px auto;
+    max-width: 300px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.borda_créditos:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo para os títulos */
+h1 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #fff;
+    background: rgba(0,0,0,0.2);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 1.5em;
+}
+
+h3, h4 {
+    color: #fff;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Estilo para os links dos jogos */
+h3 a {
+    display: inline-block;
+    color: #fff;
+    background: rgba(0,0,0,0.3);
+    padding: 8px 15px;
+    margin: 5px 0;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+h3 a:hover {
+    background: rgba(0,0,0,0.5);
+    transform: scale(1.05);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    
+    h2 {
+        font-size: 1.2em;
+    }
+    
+    .borda_créditos {
+        max-width: 90%;
+    }
+}
